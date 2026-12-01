@@ -1,10 +1,12 @@
 ///|
+#export_name("init_values")
 pub fn init_values() -> Grid[@sorted_set.SortedSet[Char]] {
   let digits = @sorted_set.SortedSet(cols.to_array())
   Grid::new(digits)
 }
 
 ///|
+#export_name("solve_values")
 pub fn solve_values(
   values : Grid[@sorted_set.SortedSet[Char]],
 ) -> Grid[@sorted_set.SortedSet[Char]] {
@@ -15,6 +17,7 @@ pub fn solve_values(
 }
 
 ///|
+#export_name("ij_assign")
 pub fn ij_assign(
   values : Grid[@sorted_set.SortedSet[Char]],
   i : Int32,
@@ -27,6 +30,7 @@ pub fn ij_assign(
 }
 
 ///|
+#export_name("ij_read")
 pub fn ij_read(
   values : Grid[@sorted_set.SortedSet[Char]],
   i : Int32,
