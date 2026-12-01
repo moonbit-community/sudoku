@@ -54,9 +54,9 @@ fn has_all_digits(seen : @sorted_set.SortedSet[Char]) -> Bool {
 
 ///|
 fn unit_solved(solution : Array[Char], index : (Int32) -> Int32) -> Bool {
-  let mut seen : @sorted_set.SortedSet[Char] = @sorted_set.new()
+  let mut seen : @sorted_set.SortedSet[Char] = @sorted_set.SortedSet::empty()
   for offset in 0..<9 {
-    seen = seen.add(solution[index(offset)])
+    seen = seen.insert(solution[index(offset)])
   }
   has_all_digits(seen)
 }
